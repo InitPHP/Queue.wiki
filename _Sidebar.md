@@ -13,6 +13,7 @@
 - [Handlers & Routing](Handlers-and-Routing)
 - [The Worker](The-Worker)
 - [Retries & Dead-Letters](Retries-and-Dead-Letters)
+- [Idempotent Consumption](Idempotent-Consumption)
 
 **Transports**
 - [Overview](Transports)
